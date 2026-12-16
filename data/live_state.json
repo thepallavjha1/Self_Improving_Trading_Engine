@@ -1,4 +1,9 @@
 {
-  "in_position": false,
-  "balance": 10225.1992
+  "in_position": true,
+  "entry_price": 44250.0,
+  "entry_time": "2026-12-16T07:15:00+00:00",
+  "qty": 0.03697247168361582,
+  "balance": 10225.1992,
+  "hold_bars": 0,
+  "tp1_hit": false
 }

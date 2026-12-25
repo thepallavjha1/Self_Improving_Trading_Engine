@@ -1,7 +1,7 @@
-version: '39'
+version: '40'
 entry:
   indicator: RSI
-  threshold: 43.0
+  threshold: 41.0
 direction: LONG
 stop_loss_pct: 1.0
 take_profit_pct: 15.0

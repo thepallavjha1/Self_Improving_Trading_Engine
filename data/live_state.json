@@ -4,6 +4,6 @@
   "entry_time": "2026-12-31T19:15:00+00:00",
   "qty": 0.03376450020775454,
   "balance": 10360.7213,
-  "hold_bars": 0,
+  "hold_bars": 1,
   "tp1_hit": false
 }
